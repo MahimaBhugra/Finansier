@@ -1,0 +1,20 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": { 
+
+    "paths":{//paths lets you declare how TypeScript should resolve an import in your require/imports.
+      "@/*":["./src/*"]
+    },
+
+    "types":["vite/client"]//will help us to use the particular variable in the environment variables
+
+}
+}
