@@ -7,7 +7,7 @@ import {
 
 
 export const api = createApi({
-  baseQuery: fetchBaseQuery({ baseUrl: import.meta.env.VITE_BASE_URL }),//the end point of the API 
+  baseQuery: fetchBaseQuery({ baseUrl: "https://finansier-backend.onrender.com"}),//the end point of the API 
   reducerPath: "main",//reducerPath is a configuration option that specifies where the API slice reducer should be attached in your root state
   tagTypes: ["kpis", "Products","Transactions"],
   endpoints: (build) => ({ //define all the queries we want to have,we get this build directly from the arguments of this function
