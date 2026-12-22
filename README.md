@@ -1,6 +1,6 @@
-# Revenue Radar
+# Finansier
 
-**Revenue Radar** is a MERN Stack-based web application that provides a visual dashboard of a company's business data. It helps users monitor revenue, analyse sales performance, track growth and gain meaningful insights through interactive charts and data visualisations.
+**Finansier** is a MERN Stack-based web application that provides a visual dashboard of a company's business data. It helps users monitor revenue, analyse sales performance, track growth and gain meaningful insights through interactive charts and data visualisations.
 
 ## Features
 
